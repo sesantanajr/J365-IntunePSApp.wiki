@@ -6,7 +6,7 @@
 - 4. [Install & Uninstall Engine](Install-and-Uninstall-Engine)
 - 5. [Detection & Package Mark](Detection-Rules-and-Package-Mark)
 - 6. [23 Ready-Made Actions](Ready-Made-Actions)
-- 7. [Batch Packaging & Kits](Batch-Packaging-and-Kits)
+- 7. [Batch Packaging, Kits & Update All](Batch-Packaging-and-Kits)
 - 8. [Intune Publishing & Supersedence](Publishing-to-Intune-and-Supersedence)
 - 9. [Script Signing & App Control](Script-Signing-and-App-Control)
 - 10. [CLI & Automation](CLI-and-Automation)
@@ -24,7 +24,7 @@
 - 4. [Motor de Instalação e Remoção](Motor-de-Instalacao-e-Desinstalacao)
 - 5. [Detecção e Marca do Pacote](Regras-de-Deteccao-e-Marca-do-Pacote)
 - 6. [23 Ações Prontas](Acoes-Prontas)
-- 7. [Lote e Kits (.j365batch)](Empacotamento-em-Lote-e-Kits)
+- 7. [Lote, Kits e Atualizar Todos](Empacotamento-em-Lote-e-Kits)
 - 8. [Publicação e Substituição](Publicacao-no-Intune-e-Substituicao)
 - 9. [Assinatura e App Control](Assinatura-de-Scripts-e-App-Control)
 - 10. [Linha de Comando e CI/CD](Linha-de-Comando-e-Automacao)
@@ -35,7 +35,7 @@
 ---
 
 ### Downloads & Links
-- [Download ZIP v3.1.0 (~70 MB)](https://github.com/sesantanajr/J365-IntunePSApp/releases/download/v3.1.0/J365-IntunePSApp-3.1.0-win-x64.zip)
+- [Download ZIP v3.2.0 (~70 MB)](https://github.com/sesantanajr/J365-IntunePSApp/releases/download/v3.2.0/J365-IntunePSApp-3.2.0-win-x64.zip)
 - [All Release Assets](https://github.com/sesantanajr/J365-IntunePSApp/releases/latest)
 - [Repository README](https://github.com/sesantanajr/J365-IntunePSApp)
 - [Changelog](https://github.com/sesantanajr/J365-IntunePSApp/blob/main/CHANGELOG.md)
